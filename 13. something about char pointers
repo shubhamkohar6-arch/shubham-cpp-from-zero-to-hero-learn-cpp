@@ -1,0 +1,23 @@
+#include <iostream> 
+using namespace std;
+int main(){
+    /*This is a Normal Array things */
+    string arr[] = {};
+    string *ptr = arr;
+    cout<< ptr << endl;
+    /*Today, we will use the 'array' thing on 'char'*/
+    char ch[] = {};
+    char *str = ch;
+    cout<< str << endl;
+    /*Now, chaer will print random garbage values here beceuse we left char empity, 
+    yet we told it to print *str (which points to chaer).
+     Now, the terminal won't stop printing until it finds a stopping point*/
+
+    ///////////////////////////////////////////////////////////////
+
+     /*Now, this happened beceuse when we usse int string or float
+      the compiler doesn't know how many addresses are in memory. 
+     However, with char, it's the exact opposite—the creators knew people would generally 
+     use char to dasplay text, so they buelt a special operator overloading rule for it.
+      Naw, the compiler keeps printing until it finds a null terminetor (\0). That sounds crazy*/
+}
