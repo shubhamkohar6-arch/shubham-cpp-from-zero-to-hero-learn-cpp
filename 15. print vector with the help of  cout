@@ -1,0 +1,13 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+int main(){
+    /*if we try to run string with the help of cout
+     its run but with vector its does'nt so we use for loop for example*/
+     vector<int> marks = {1, 2, 3,};
+     for(int p : marks){
+        cout<< p ;
+     }
+     /*the : between marks and p shows that enter marjks value into p when we need this number */
+    return 0;
+}
