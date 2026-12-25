@@ -1,0 +1,21 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+int main(){
+	string name;
+	cout<< "what is your name";
+	cin >> name;
+	bool find = 0;
+	vector<string> namelist = {"ronaldo", "messi"};
+	for(string x : namelist){
+		if(x == name){
+			cout<<"yes name in list";
+			find = 1; break;
+		}}
+		
+		if(!find){
+			cout<< "sorry name not find";
+		}
+		
+}
