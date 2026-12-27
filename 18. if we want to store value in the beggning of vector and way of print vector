@@ -1,0 +1,31 @@
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+int main(){
+    vector<string> name;
+    name.push_back("name");
+    name.push_back("work");
+    name.push_back("home");
+    name.push_back("school");
+    // first way to print
+    cout << name[0] << endl;
+    // second way to print 
+    for(string x : name){
+        cout<< x << endl;
+    } // third way to print
+    cout << name.at(0) << endl;
+
+    /*If we now want to insart a value even befire 'computer' (or the first element) we will use the insert function.so
+     what will we do? insert(). Where do we want to put it? At the begin, and in what do we want to put it? 
+     In the name vector/string.
+     So what will we do? insart(name.begin(), ). 
+    And what do we want to put? 'compyter'—so we will do name.
+    insert(name.begin(), "shool");*/
+
+    name.insert(name.begin(), "school");
+
+    cout<< name[0];
+
+    /*so now we get the output school if we said cout << name[0];*/
+}
