@@ -1,0 +1,32 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+int main(){
+	// so this is a vector 
+	vector<string> name;
+	// this is values inside vector but if we want to erase first value
+	name.push_back("machine");
+	name.push_back("machine");
+	// if we want to erase first value we use erase  first 
+	name.erase(name.begin());
+	cout<< name.size() << endl;
+	// but if we want to erase last value then let's find out 
+	vector<string> anything;
+	anything.push_back("erase");
+	anything.push_back("value");
+	// so if we want to erase the last value we simply said end() to earse
+	anything.erase(anything.end() -1);
+	
+	cout<< anything[0] << " "<< anything [1] << endl;
+	/* so here we try to print vale [1] but its not gona to print cuz we already delet him but wait what is this 
+	 *   Oh, what happaned? Why is it still printang? Well, calm down. 
+	 *   So C++ is a bit different—it doesn't immediantely wipe old deleted data from memory
+	 *    it just marks that space as empty. 
+	 *   Now what we are doing is trying to access the exect thing we already deleted
+	 *    which causas cout to still print that deleted value.
+	 *    This is called undefined bahavior.*/
+	
+	
+	return 0;
+}
